@@ -2,7 +2,7 @@
   "origin": "https://elixir.menu",
   "name": "elixir.menu",
   "description": "Tools and recommendations for Elixir applications.",
-  "contact": "consulting@optimum.ba",
+  "contact": "almir@optimum.ba",
   "siteType": "content",
   "about": [
     "elixir.menu is an independent editorial guide by Optimum Tech for choosing tools for Elixir applications. Start with an application type, explore a Phoenix and LiveView web stack, and choose libraries by feature. Recommendations describe their reasons and limits so that a reader can make a decision in the context of a particular application.",
@@ -27,7 +27,7 @@
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "consulting",
-      "email": "consulting@optimum.ba"
+      "email": "almir@optimum.ba"
     },
     "sameAs": [
       "https://github.com/optimumBA",
