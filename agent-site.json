@@ -52,7 +52,7 @@
       },
       {
         "title": "Apply the project’s requirements",
-        "body": "Read README.md, mix.exs, mix.lock and runtime pins before proposing changes. Preserve the existing architecture and maintained workflow. Choose tools for actual needs, explain their integration work and verify details against the installed-version documentation linked by each entry."
+        "body": "Read README.md, mix.exs, mix.lock and runtime pins before proposing changes. Preserve the existing architecture and maintained workflow. Defaults are open-source or self-hosted tools wherever a team can reasonably run them. Choose tools for actual needs, explain their integration work and verify details against the installed-version documentation linked by each entry."
       },
       {
         "title": "Verify the resulting application",

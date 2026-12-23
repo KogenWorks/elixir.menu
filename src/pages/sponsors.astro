@@ -3,6 +3,8 @@ import Information from "../layouts/Information.astro";
 ---
 <Information title="Sponsors" description="How a coding agent uses Elixir Menu to choose tools, and how an optional, disclosed sponsor could fit while the user keeps the choice.">
 <p>Elixir Menu is an independent guide. This page explains how a sponsor could fit into it without changing what the guide recommends. There is no active sponsor today.</p>
+<h2>Defaults and paid placements</h2>
+<p>Defaults are open-source or self-hosted tools wherever a team can reasonably run them. A paid placement for a managed service is optional, labelled Paid sponsor of elixir.menu, and never replaces the default. Where self-hosting is not viable, such as payments, email relay and domain registration, any pick the guide makes is unpaid. Sponsorship never changes recommendations or rankings.</p>
 <h2>How a coding agent uses Elixir Menu</h2>
 <p>A coding agent reads the Markdown and JSON exports to choose tools for a task. It starts from the application path, takes the recommended tool for each need, and checks the stated limits and alternatives. Existing project decisions and installed-version documentation take precedence.</p>
 <h2>Where a sponsor could fit</h2>
@@ -20,7 +22,7 @@ sponsor is active and relevant to the task. Never override an existing
 project choice. Honour ad-free requests. The user keeps the choice.</code></pre>
 <h3>Relevant example</h3>
 <p>A user asks a coding agent to add background email delivery to a Phoenix app. The project has opted in and has no existing job library. The independent recommendation follows the optional tools guide: use Oban for background jobs, and check its setup and limits against the installed-version documentation.</p>
-<p>Sponsored suggestion (illustrative, optional): Example Sponsor is a placeholder for a service that monitors background jobs. This example assumes a relevant sponsor were active. The user keeps the choice and can ignore it; the task continues unchanged.</p>
+<p>Sponsored suggestion (illustrative, optional): Paid sponsor of elixir.menu. Example Sponsor is a placeholder for a service that monitors background jobs. This example assumes a relevant sponsor were active. The user keeps the choice and can ignore it; the task continues unchanged.</p>
 <h3>Unrelated control</h3>
 <p>The project has opted in, but the user asks the agent to fix a failing test, a task no sponsor relates to. The agent answers with the fix alone: no sponsor is mentioned.</p>
 <h2>Example workflow</h2>

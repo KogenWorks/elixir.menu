@@ -27,6 +27,10 @@ The static output is `dist/`. For a local preview, run `npm run dev`.
 
 The guide is an editorial reference. It is not a framework or installer, and the complete set of optional libraries has not been tested as one integrated distribution.
 
+## Defaults and paid placements
+
+Make the default pick an open-source or self-hosted tool wherever a team can reasonably run it. A managed service may have an optional paid placement, labelled `Paid sponsor of elixir.menu`, but it never takes the default's place, and sponsorship never changes a recommendation or ranking. Where self-hosting is not viable, such as payments, email relay and domain registration, any pick the guide makes is unpaid.
+
 ## License
 
 Original source and editorial content use [Apache 2.0](LICENSE). The bundled Rethink Sans font retains its SIL Open Font License; see [NOTICE](NOTICE). Linked projects keep their own licenses.
