@@ -86,6 +86,13 @@ llms.write_text(existing)
 headers=dist/'_headers';body=headers.read_text() if headers.exists() else ''
 if '/*.md\n  Content-Type: text/markdown;' not in body:body+='\n/*.md\n  Content-Type: text/markdown; charset=utf-8\n'
 body+='\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n'
+for page in sorted(dist.rglob('*.html')):
+    canonical=re.search(r'<link rel="canonical" href="([^"]+)"',page.read_text())
+    if page.name=='404.html' or not canonical:continue
+    relative=page.relative_to(dist).as_posix().removesuffix('/index.html').removesuffix('.html')
+    name=('index' if relative=='index' else relative)+'.md';mirror=dist/'agent-content'/name
+    for path in ['/agent-content/'+name]+(['/'+name] if (dist/name).read_text()==mirror.read_text() else []):
+        body+=f'\n{path}\n  Link: <{canonical[1]}>; rel="canonical"\n'
 headers.write_text(body)
 print('Generated page Markdown and agent guide from built HTML')
 
