@@ -78,15 +78,16 @@ try {
         check(get(`${route}.md`) === get(`agent-content/${route}.md`), `${route} Markdown twin`);
         checked.push(`${route}.md`, `agent-content/${route}.md`, `${route}/index.html`);
       }
+      const stripSource = text => text.replace(/(\?|&amp;|&)utm_source=elixirmenu/g, '');
       for (const [output, owner] of Object.entries({ 'app-guide': 'app-types', stack: 'stack', runtime: 'runtime', optional: 'optional' })) {
         const expected = json(path.join(workspace, `content/${owner}.json`));
         if (owner === 'runtime') { const tools = json(path.join(workspace, 'content/optional.json')).groups.flatMap(g => g.items); expected.pipelines = expected.pipeline_ids.map(id => tools.find(t => t.id === id)); }
-        check(isDeepStrictEqual(JSON.parse(get(`${output}.json`)), expected), `${output} structured export`);
+        check(isDeepStrictEqual(JSON.parse(stripSource(get(`${output}.json`))), expected), `${output} structured export`);
         check(get(`${output}.md`) === get(`${output}.json.md`), `${output} Markdown twin`);
-        for (const ext of ['md', 'json']) check(get(`${output}.${ext}`) === read(path.join(workspace, `.generated/${output}.${ext}`)), `${output} curated export`);
+        for (const ext of ['md', 'json']) check(stripSource(get(`${output}.${ext}`)) === read(path.join(workspace, `.generated/${output}.${ext}`)), `${output} curated export`);
         checked.push(`${output}.md`, `${output}.json`, `${output}.json.md`);
       }
-      check(get('setup.md') === read(path.join(workspace, '.generated/setup.md')), 'setup curated export');
+      check(stripSource(get('setup.md')) === read(path.join(workspace, '.generated/setup.md')), 'setup curated export');
       const editorial = checked.filter(f => !['robots.txt', 'index.html', 'sitemap.xml'].includes(f));
       const current = Object.fromEntries(editorial.map(f => [f, hash(path.join(dist, f))]));
       if (stable) check(isDeepStrictEqual(current, stable), 'editorial exports changed across builds'); else stable = current;

@@ -112,3 +112,6 @@ if sitemap.exists():
 # Keep non-page assets on the static delivery route. phx.tools owns its existing all-route middleware.
 if config['origin'] != 'https://phx.tools':
     (dist/'_routes.json').write_text(json.dumps({'version':1,'include':['/*'],'exclude':['/_astro/*','/agent-content/*','/brand/*','/images/*','/fonts/*','/*.md','/*.txt','/*.xml','/*.js','/*.css','/*.png','/*.svg','/*.ico','/*.pdf','/*.woff2','/*.json']})+'\n')
+
+from tag_outbound_links import tag_dist
+tag_dist(dist)
