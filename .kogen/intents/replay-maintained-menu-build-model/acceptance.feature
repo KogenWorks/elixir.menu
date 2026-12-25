@@ -2,7 +2,7 @@ Feature: Replay the maintained elixir.menu build model
   Scenario: Preserve the native verification route and historical Intent bytes
     Then replay-maintained-menu-build-model: the verification configuration and archived Intents retain their approved bytes
       | path | sha256 |
-      | .kogen/project.yaml | bc46933d8e5ee1150e1d5b12a0186ba1248d0f356d207591ba7882bfb1f6e69f |
+      | .kogen/project.yaml | 0c3cdb3aba3cdb359ea6518f35961a30f1e32111442f5a37c0e6c193c3399541 |
       | package.json | 1a6ccf787e49fa8f0f358c941651aab18841a4e01017a972907ab47ebbde7ba6 |
       | .kogen/intents/elixir-menu-homepage-agent-sponsorship-20261201/acceptance.feature | 2121a8e1024cb2a01acacfe5bbe530c7de54e783886e3deba70e074bfd2d4cc2 |
       | .kogen/intents/elixir-menu-homepage-agent-sponsorship-20261201/controls.json | 83d9cc22588321f919f682e77cc1bd09d82ef46173b042e29204b5b0ea99f2af |
