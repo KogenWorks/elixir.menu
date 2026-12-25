@@ -1,9 +1,9 @@
 {
   "name": "elixir.menu",
   "origin": "https://elixir.menu",
-  "title": "elixir.menu — Tools for your Elixir app",
-  "description": "Recommended tools for Elixir applications. Start with your application type, explore a Phoenix and LiveView web stack, and choose libraries by feature.",
-  "shareAlt": "elixir.menu — Tools for your Elixir app. An Optimum Tech project.",
+  "title": "elixir.menu - Curated Elixir & Phoenix tools, libraries and APM picks",
+  "description": "Independent guide to Elixir and Phoenix tools: LiveView stack, background jobs, observability and APM, accounts, APIs, testing, and deployment.",
+  "shareAlt": "elixir.menu - Curated Elixir & Phoenix tools, libraries and APM picks. A Kogen Works project.",
   "routes": [
     "/"
   ],

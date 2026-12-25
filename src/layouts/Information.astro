@@ -10,11 +10,11 @@ const canonical = new URL(Astro.url.pathname, site.origin).href;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>{title} — {site.name}</title>
+    <title>{title} - {site.name}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={`${title} — ${site.name}`} />
+    <meta property="og:title" content={`${title} - ${site.name}`} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={`${site.origin}/brand/share.png`} />
